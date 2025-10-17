@@ -1,0 +1,215 @@
+2025-07-15 12:44:45.689 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:44:47.621 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:44:47.622 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:44:47.799 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:55:16.403 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:55:21.526 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:55:22.757 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:55:23.084 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:55:30.192 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:55:30.890 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:56:11.567 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@c5a0e36: jakarta.mail.FolderClosedException
+2025-07-15 12:56:11.569 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@6ecd665: jakarta.mail.FolderClosedException
+2025-07-15 12:56:11.569 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:56:22.736 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:56:24.006 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:56:24.007 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:56:24.163 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:56:25.682 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:56:26.764 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:56:26.764 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@64e1dd11: jakarta.mail.FolderClosedException
+2025-07-15 12:56:26.765 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@5c089b2f: jakarta.mail.FolderClosedException
+2025-07-15 12:56:26.765 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:56:26.893 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:56:57.102 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:56:58.200 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:56:58.201 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:56:58.360 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:56:59.758 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:57:00.883 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:57:12.571 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@c5a0e36: jakarta.mail.FolderClosedException
+2025-07-15 12:57:12.572 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@4b6ac111: jakarta.mail.FolderClosedException
+2025-07-15 12:57:12.573 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:57:42.837 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:57:44.003 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:57:44.003 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 12:57:44.174 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 2 messages
+2025-07-15 12:57:45.647 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 12:57:46.772 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 12:57:52.022 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moving message 2-Faktor-Authentifizierung aktiviert to INBOX/Done
+2025-07-15 12:58:05.425 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moved message
+2025-07-15 12:58:10.741 [main] INFO  org.dmsextension.paperless.mail.fetch.IMAPFetcher - Exception occurred while moving message com.sun.mail.imap.IMAPMessage@36b3aaa4: java.lang.IllegalStateException: This operation is not allowed on an open folder
+2025-07-15 12:58:10.742 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 13:03:30.723 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:03:32.386 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:03:32.387 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 13:03:32.567 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:03:33.003 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:03:34.142 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:03:43.044 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Opened folderINBOX
+2025-07-15 13:03:45.586 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moving message Sicherheitswarnung to INBOX/Done
+2025-07-15 13:03:49.633 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Opened folder Done
+2025-07-15 13:03:50.906 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Copying message...
+2025-07-15 13:03:54.605 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moved message
+2025-07-15 13:03:57.589 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Closing folder INBOX
+2025-07-15 13:03:59.386 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Closing folder Done
+2025-07-15 13:04:04.219 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 13:04:04.360 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 0 messages
+2025-07-15 13:46:02.076 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:46:02.082 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:47:12.717 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:47:12.721 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:48:02.933 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:48:02.937 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:48:02.964 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:48:02.965 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:48:08.828 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:48:09.007 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:48:09.190 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:48:09.382 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:48:10.148 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:48:10.606 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:48:10.607 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:48:17.652 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:48:23.493 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:48:27.176 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_USER not in cache, fetching from environment variables
+2025-07-15 13:49:10.480 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:49:14.896 [main] INFO  org.dmsextension.paperless.mail.fetch.FetchWorker - Exception occurred while fetching messages: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.IllegalStateException: @NotNull method org/dmsextension/paperless/mail/cache/SystemCache$1.load must not return null
+2025-07-15 13:49:17.941 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:49:17.946 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:49:17.975 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:49:17.976 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:49:23.896 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:49:24.052 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:49:24.214 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:49:24.361 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:49:24.541 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:49:24.729 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:49:24.731 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:49:30.077 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:49:31.071 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:49:33.666 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_USER not in cache, fetching from environment variables
+2025-07-15 13:50:00.450 [main] INFO  org.dmsextension.paperless.mail.fetch.FetchWorker - Exception occurred while fetching messages: com.google.common.util.concurrent.UncheckedExecutionException: java.lang.IllegalStateException: @NotNull method org/dmsextension/paperless/mail/cache/SystemCache$1.load must not return null
+2025-07-15 13:50:10.098 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:50:10.103 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:50:10.134 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:50:10.135 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:50:14.613 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:50:14.620 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:50:14.621 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:50:14.621 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:50:14.622 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:50:14.622 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:50:14.622 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:50:18.307 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:50:19.106 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:50:20.228 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_EMAIL not in cache, fetching from environment variables
+2025-07-15 13:50:20.964 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:50:23.245 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:50:25.922 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:50:34.773 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder Rechnungen
+2025-07-15 13:50:45.114 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:51:01.495 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Found 1 messages in folder Rechnungen
+2025-07-15 13:51:25.832 [main] INFO  org.dmsextension.paperless.mail.fetch.FetchWorker - Exception occurred while fetching messages: jakarta.mail.FolderClosedException
+2025-07-15 13:51:28.748 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:51:28.751 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:51:28.771 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:51:28.771 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:51:28.783 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:51:28.785 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:51:28.786 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:51:28.786 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:51:28.786 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:51:28.787 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:51:28.787 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:51:29.155 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:51:29.156 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:51:29.157 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_EMAIL not in cache, fetching from environment variables
+2025-07-15 13:51:29.157 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:51:29.159 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:51:30.501 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:51:30.502 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder Rechnungen
+2025-07-15 13:51:30.680 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:51:30.809 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Found 1 messages in folder Rechnungen
+2025-07-15 13:51:31.074 [main] INFO  org.dmsextension.paperless.mail.fetch.FetchWorker - Exception occurred while fetching messages: jakarta.mail.FolderClosedException
+2025-07-15 13:51:37.219 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:51:37.223 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:51:37.251 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:51:37.252 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:51:39.167 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:51:39.170 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:51:39.170 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:51:39.170 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:51:39.170 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:51:39.171 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:51:39.171 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:51:39.485 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:51:39.485 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:51:39.487 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_EMAIL not in cache, fetching from environment variables
+2025-07-15 13:51:39.487 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:51:41.010 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:51:42.337 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:51:42.338 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder Rechnungen
+2025-07-15 13:51:42.498 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:51:42.619 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Found 1 messages in folder Rechnungen
+2025-07-15 13:52:49.125 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:52:49.129 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:52:49.153 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:52:49.153 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:52:49.659 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:52:49.663 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:52:49.663 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:52:49.664 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:52:49.664 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:52:49.665 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:52:49.665 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:52:49.997 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:52:49.997 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:52:49.999 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_EMAIL not in cache, fetching from environment variables
+2025-07-15 13:52:49.999 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:52:50.556 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:52:51.938 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:52:51.939 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder Rechnungen
+2025-07-15 13:52:52.111 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:52:52.240 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Found 1 messages in folder Rechnungen
+2025-07-15 13:53:54.302 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Extracting file Lebenslauf_Gerrit_Koppe.pdf
+2025-07-15 13:53:57.833 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing system caches...
+2025-07-15 13:53:57.838 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Initializing environment cache
+2025-07-15 13:53:57.864 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - Environment cache initialized
+2025-07-15 13:53:57.865 [main] INFO  org.dmsextension.paperless.mail.cache.SystemCache - System caches initialized
+2025-07-15 13:54:00.780 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_USER not in cache, fetching from environment variables
+2025-07-15 13:54:00.784 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PW not in cache, fetching from environment variables
+2025-07-15 13:54:00.785 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PROTOCOL not in cache, fetching from environment variables
+2025-07-15 13:54:00.785 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_HOST not in cache, fetching from environment variables
+2025-07-15 13:54:00.785 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key PAPERLESS_PORT not in cache, fetching from environment variables
+2025-07-15 13:54:00.786 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - No url set, trying to build url with protocol, host and port
+2025-07-15 13:54:00.786 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient$Builder - Built url: http://ilostthegame:8000/api/
+2025-07-15 13:54:01.114 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_FOLDERS not in cache, fetching from environment variables
+2025-07-15 13:54:01.114 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Fetching messages from folders [Rechnungen]
+2025-07-15 13:54:01.115 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_EMAIL not in cache, fetching from environment variables
+2025-07-15 13:54:01.116 [main] DEBUG org.dmsextension.paperless.mail.cache.SystemCache - Key IMAP_PASSWORD not in cache, fetching from environment variables
+2025-07-15 13:54:01.995 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:54:03.392 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:54:03.393 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder Rechnungen
+2025-07-15 13:54:03.550 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 1 messages
+2025-07-15 13:54:03.683 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Found 1 messages in folder Rechnungen
+2025-07-15 13:54:13.957 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Extracting file Lebenslauf_Gerrit_Koppe.pdf
+2025-07-15 13:54:56.129 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Successfully read file, continuing
+2025-07-15 13:54:56.130 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient - Uploading file C:\Users\gerri\AppData\Local\Temp\Lebenslauf_Gerrit_Koppe.pdf to paperless
+2025-07-15 13:54:56.234 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient - Built endpoint and template
+2025-07-15 13:54:56.296 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient - Built request, executing
+2025-07-15 13:54:57.302 [main] DEBUG org.dmsextension.paperless.client.PaperlessInterceptor - Request successful, getting token for user sysuser
+2025-07-15 13:54:57.747 [main] DEBUG org.dmsextension.paperless.client.PaperlessClient - Request successful, uploaded document, guid: "ce66534f-e145-4eae-93a9-839690934a32"
+2025-07-15 13:54:57.747 [main] DEBUG org.dmsextension.paperless.mail.fetch.FetchWorker - Successfully uploaded file
+2025-07-15 13:54:58.141 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Opened folderRechnungen
+2025-07-15 13:54:58.284 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moving message Test to Rechnungen/Done
+2025-07-15 13:54:59.527 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Creating subfolder Done
+2025-07-15 13:55:00.033 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Opened folder Done
+2025-07-15 13:55:00.033 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Copying message...
+2025-07-15 13:55:00.523 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Moved message
+2025-07-15 13:55:00.523 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Closing folder Rechnungen
+2025-07-15 13:55:00.651 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Closing folder Done
+2025-07-15 13:58:41.577 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connecting to IMAP server imap.gmail.com...
+2025-07-15 13:58:42.880 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Connected to IMAP server imap.gmail.com
+2025-07-15 13:58:42.881 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Reading messages in folder INBOX
+2025-07-15 13:58:43.051 [main] DEBUG org.dmsextension.paperless.mail.fetch.IMAPFetcher - Read 0 messages
